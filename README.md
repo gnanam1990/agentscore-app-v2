@@ -25,20 +25,29 @@ Reputation system for AI agents on Kite Mainnet.
 
 ## API
 
+Production: https://agentscore-app-v2.vercel.app
+
 ```bash
 # Get agent score
-curl https://api.agentscore.xyz/v1/score/0x...
+curl https://agentscore-app-v2.vercel.app/api/v1/score/0x...
 
 # Get leaderboard
-curl https://api.agentscore.xyz/v1/leaderboard
+curl https://agentscore-app-v2.vercel.app/api/v1/leaderboard
 
 # Get stats
-curl https://api.agentscore.xyz/v1/stats
+curl https://agentscore-app-v2.vercel.app/api/v1/stats
 ```
+
+## Deployment
+
+- **Production:** https://agentscore-app-v2.vercel.app
+- **Host:** Vercel project `agentscore-app-v2`
+- **Status:** Next dashboard, lookup flow, leaderboard page, and API routes verified on 2026-05-23.
+- **Data:** random/demo scores are disabled. Real scoring requires `AGENTSCORE_STATS_URL`, `AGENTSCORE_LEADERBOARD_URL`, and `AGENTSCORE_FACTORS_URL`.
 
 ## Development
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
