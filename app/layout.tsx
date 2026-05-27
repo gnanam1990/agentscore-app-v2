@@ -5,6 +5,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "AgentScore",
   description: "Reputation system for AI agents on Kite Mainnet.",
+  icons: {
+    icon: "/brand/kite-logo-mark-beige.png",
+  },
 };
 
 export default function RootLayout({
@@ -16,6 +19,7 @@ export default function RootLayout({
         <div className="shell">
           <header className="topbar">
             <Link className="brand" href="/">
+              <img className="brand-logo" src="/brand/kite-logo-beige.png" alt="Kite" />
               AgentScore
             </Link>
             <nav className="nav" aria-label="Primary">
